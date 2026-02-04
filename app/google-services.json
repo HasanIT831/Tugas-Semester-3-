@@ -1,0 +1,55 @@
+{
+  "project_info": {
+    "project_number": "664502287430",
+    "project_id": "ursa-nusantara",
+    "storage_bucket": "ursa-nusantara.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:664502287430:android:fc51a9e501e428c6875e47",
+        "android_client_info": {
+          "package_name": "com.example.ursaevent"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "664502287430-1a813vj19drrm687tspc0ajv3pqgsptj.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.ursaevent",
+            "certificate_hash": "c5f6dc55cc1af8dd2e3d8baa319f2b5552d04724"
+          }
+        },
+        {
+          "client_id": "664502287430-ubjq2dpudn1ebbojgu2ifliin3ipla50.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.ursaevent",
+            "certificate_hash": "fd697c634b707787eaabd8d83e3c918573054f4e"
+          }
+        },
+        {
+          "client_id": "664502287430-7tq37k3tfh6lko96n7123p3mi7s658vh.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA4M8zzH8rSfxnqFMhekXNyCs4ylENjhu8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "664502287430-7tq37k3tfh6lko96n7123p3mi7s658vh.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
